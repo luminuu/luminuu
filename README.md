@@ -1,10 +1,9 @@
 ## Hi, I'm Jessica 👋
 
-I'm a frontend developer from Germany with over 17 years of professional development experience. I'm looking for a new opportunity where I also can contribute to [WordPress](https://github.com/WordPress).
+I'm a frontend and WordPress developer from Germany with over 20 years of professional development experience.
 
 ### Short facts
-🔭 I’m currently learning about Full Site Editing, React and advanced vanilla JS.
-<br>✨ I was part of the WordPress 5.6 release squad and will be the Default Theme lead for the upcoming 6.4 release.
+<br>✨ I was part of the WordPress 5.6 release squad and also was the Default Theme lead for the 6.4 release.
 <br>💬 Ask me something about CSS!
 <br>😄 Pronouns: she/her
 <br>⚡ Fun fact: I volunteered at an animal shelter for about five years.
